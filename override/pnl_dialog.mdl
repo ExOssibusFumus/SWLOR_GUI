@@ -1,0 +1,268 @@
+#MAXMODEL ASCII
+# model: PNL_DIALOG
+filedependancy PNL_DIALOG.max
+newmodel PNL_DIALOG
+setsupermodel PNL_DIALOG NULL
+setanimationscale 1
+#MAXGEOM  ASCII
+beginmodelgeom PNL_DIALOG
+node dummy PNL_DIALOG
+  parent NULL
+  position 0 0 0
+endnode
+node trimesh Plane14
+  parent PNL_DIALOG
+  ambient 0.218298 0.118953 0.0640517
+  diffuse 1 1 1
+  specular 0.045 0.045 0.045
+  shininess 26
+  bitmap gui_boxes_dialog
+  verts 4
+      -1.7500000    0.0800000    0.0000000
+      -1.7500000   -0.0800000    0.0000000
+       4.2500000    0.0800000    0.0000000
+       4.2500000   -0.0800000    0.0000000
+  tverts 4
+       0.7030350    0.9353830  0
+       0.7030350   -0.0646170  0
+       0.7344650    0.9353780  0
+       0.7344650   -0.0646222  0
+  faces 2
+    0 1 2  1  0 1 2   1
+    3 2 1  1  3 2 1   1
+  position 1.8 -0.6 0.02
+  orientation 0 0 0 0
+endnode
+node dummy indextextbottom
+  parent Plane14
+  position -1.58 -0.03 0.05
+  orientation 0 0 0 0
+endnode
+node dummy repliesviewport0
+  parent Plane14
+  position -1.74 -0.07 0.13
+  orientation 0 0 0 0
+endnode
+node animmesh Plane15
+  parent PNL_DIALOG
+  ambient 0.218298 0.118953 0.0640517
+  diffuse 1 1 1
+  specular 0.045 0.045 0.045
+  shininess 26
+  bitmap gui_boxes_dialog
+  verts 4
+      -1.7500000    0.1600000    0.0000000
+      -1.7500000   -0.1600000    0.0200000
+       4.2500000    0.1600000    0.0000000
+       4.2500000   -0.1600000    0.0200000
+  tverts 4
+       0.7030350    0.9374840  0
+       0.7030350   -0.0000157  0
+       0.7344650    0.9374820  0
+       0.7344650   -0.0000182  0
+  faces 2
+    0 1 2  1  0 1 2   1
+    3 2 1  1  3 2 1   1
+  sampleperiod 0
+  position 1.8 -0.36 0.02
+  orientation 0 0 0 0
+endnode
+node trimesh Plane12
+  parent PNL_DIALOG
+  ambient 0.218298 0.118953 0.0640517
+  diffuse 1 1 1
+  specular 0.045 0.045 0.045
+  shininess 26
+  bitmap gui_boxes_dialog
+  verts 4
+      -1.7500000    0.0800000    0.0000000
+      -1.7500000   -0.0800000    0.0000000
+       4.2500000    0.0800000    0.0000000
+       4.2500000   -0.0800000    0.0000000
+  tverts 4
+       0.7030350    0.9978830  0
+       0.7030350   -0.0021170  0
+       0.7344650    0.9978780  0
+       0.7344650   -0.0021222  0
+  faces 2
+    0 1 2  1  0 1 2   1
+    3 2 1  1  3 2 1   1
+  position 1.8 -0.12 0.02
+  orientation 0 0 0 0
+endnode
+node dummy name0
+  parent PNL_DIALOG
+  position 0.8 -0.07 0.05
+  orientation 0 0 0 0
+endnode
+node dummy name1
+  parent PNL_DIALOG
+  position 6.03 -0.27 0.05
+  orientation 0 0 0 0
+endnode
+node dummy entrytext
+  parent PNL_DIALOG
+  position 0.8 -0.28 0
+  orientation 0 0 0 0
+endnode
+node dummy repliestext
+  parent PNL_DIALOG
+  position 0.26 -1.12 0.1
+  orientation 0 0 0 0
+endnode
+node dummy repliesviewport1
+  parent repliestext
+  position 5.79 0 -0.05
+  orientation 0 0 0 0
+endnode
+node dummy entryviewport1
+  parent PNL_DIALOG
+  position 6.05 -0.27 0.05
+  orientation 0 0 0 0
+endnode
+node dummy entryviewport0
+  parent PNL_DIALOG
+  position 0.74 -2.33 0.05
+  orientation 0 0 0 0
+endnode
+node trimesh portraitback
+  parent PNL_DIALOG
+  ambient 0.218298 0.118953 0.0640517
+  diffuse 1 1 1
+  specular 0.045 0.045 0.045
+  shininess 26
+  bitmap gui_boxes_dialog
+  verts 4
+      -0.3200000    0.5000000    0.0000000
+      -0.3200000   -0.5000000    0.0000000
+       0.3200000    0.5000000    0.0000000
+       0.3200000   -0.5000000    0.0000000
+  tverts 4
+       0.7031250    0.9374990  0
+       0.7031250   -0.0000010  0
+       0.7343750    0.9374990  0
+       0.7343750   -0.0000011  0
+  faces 2
+    0 1 2  1  0 1 2   1
+    3 2 1  1  3 2 1   1
+  position 0.4 -0.57 0.04
+  orientation 0 0 0 0
+endnode
+node trimesh Portrait
+  parent portraitback
+  ambient 0.0352938 0.223527 0.216991
+  diffuse 1 1 1
+  specular 0.045 0.045 0.045
+  shininess 26
+  bitmap gui_replace01
+  verts 4
+      -0.3200000    0.5000000    0.0000000
+      -0.3200000   -0.5000000    0.0000000
+       0.3200000    0.5000000    0.0000000
+       0.3200000   -0.5000000    0.0000000
+  tverts 4
+       0.0000002    1.0000000  0
+      -0.0000001    0.2187500  0
+       1.0000000    1.0000000  0
+       1.0000000    0.2187500  0
+  faces 2
+    0 1 2  1  0 1 2   1
+    3 2 1  1  3 2 1   1
+  position 0 0 0.01
+  orientation 0 0 0 0
+endnode
+endmodelgeom PNL_DIALOG
+
+#MAXANIM ASCII
+newanim size PNL_DIALOG
+  length 33.3333
+  transtime 0
+  animroot PNL_DIALOG
+  node dummy PNL_DIALOG
+    parent NULL
+  endnode
+  node dummy Plane14
+    parent PNL_DIALOG
+    positionkey 2
+         0.0000000    1.8000000   -0.6000000    0.0200000
+        33.3333015    1.8000000  -10.6000004    0.0200000
+  endnode
+  node dummy indextextbottom
+    parent Plane14
+  endnode
+  node dummy repliesviewport0
+    parent Plane14
+  endnode
+  node animmesh Plane15
+    parent PNL_DIALOG
+    ambient 0.2 0.2 0.2
+    diffuse 0.8 0.8 0.8
+    specular 0 0 0
+    shininess 1
+    bitmap gui_boxes_dialog
+    verts 4
+        -1.7500000    0.1600000    0.0000000
+        -1.7500000   -0.1600000    0.0200000
+         4.2500000    0.1600000    0.0000000
+         4.2500000   -0.1600000    0.0200000
+    tverts 4
+         0.7030350    0.9374840  0
+         0.7030350   -0.0000157  0
+         0.7344650    0.9374820  0
+         0.7344650   -0.0000182  0
+    faces 2
+      0 1 2  1  0 1 2   1
+      3 2 1  1  3 2 1   1
+    sampleperiod 33.3333
+    animverts 8
+        -1.7500000    0.1600000    0.0000000
+        -1.7500000   -0.1600000    0.0200000
+         4.2500000    0.1600000    0.0000000
+         4.2500000   -0.1600000    0.0200000
+        -1.7500000    0.1600000    0.0000000
+        -1.7500000  -10.1599998    0.0200000
+         4.2500000    0.1600000    0.0000000
+         4.2500000  -10.1599998    0.0200000
+    animtverts 8
+         0.7030350    0.9374840  0
+         0.7030350   -0.0000157  0
+         0.7344650    0.9374820  0
+         0.7344650   -0.0000182  0
+         0.7030350    0.9374840  0
+         0.7030350   -0.0000157  0
+         0.7344650    0.9374820  0
+         0.7344650   -0.0000182  0
+  endnode
+  node dummy Plane12
+    parent PNL_DIALOG
+  endnode
+  node dummy name0
+    parent PNL_DIALOG
+  endnode
+  node dummy name1
+    parent PNL_DIALOG
+  endnode
+  node dummy entrytext
+    parent PNL_DIALOG
+  endnode
+  node dummy repliestext
+    parent PNL_DIALOG
+  endnode
+  node dummy repliesviewport1
+    parent repliestext
+  endnode
+  node dummy entryviewport1
+    parent PNL_DIALOG
+  endnode
+  node dummy entryviewport0
+    parent PNL_DIALOG
+  endnode
+  node dummy portraitback
+    parent PNL_DIALOG
+  endnode
+  node dummy Portrait
+    parent portraitback
+  endnode
+doneanim size PNL_DIALOG
+
+donemodel PNL_DIALOG

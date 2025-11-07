@@ -1,0 +1,45 @@
+#MAXMODEL ASCII
+# model: CTL_DIALOG_REPLY
+filedependancy CTL_DIALOG_REPLY.max
+newmodel CTL_DIALOG_REPLY
+setsupermodel CTL_DIALOG_REPLY NULL
+classification CHARACTER
+setanimationscale 1
+#MAXGEOM  ASCII
+beginmodelgeom CTL_DIALOG_REPLY
+node dummy CTL_DIALOG_REPLY
+  parent NULL
+endnode
+node dummy text0
+  parent CTL_DIALOG_REPLY
+  position 0.20 0 0.05
+  orientation 0 0 0 0
+endnode
+node dummy scrollmin
+  parent text0
+  position 5.65 -0.13 0
+  orientation 0 0 0 0
+endnode
+node dummy text1
+  parent CTL_DIALOG_REPLY
+  position 5.61 -0.64 0.05
+  orientation 0 0 0 0
+endnode
+node dummy scrollmax
+  parent text1
+  position 0.24 0.09 0
+  orientation 0 0 0 0
+endnode
+node dummy indextext1
+  parent CTL_DIALOG_REPLY
+  position 0.14 -0.64 0.05
+  orientation 0 0 0 0
+endnode
+node dummy indextext0
+  parent CTL_DIALOG_REPLY
+  position -0.12 0 0.13
+  orientation 0 0 0 0
+endnode
+endmodelgeom CTL_DIALOG_REPLY
+
+donemodel CTL_DIALOG_REPLY
